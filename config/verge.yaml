@@ -1,0 +1,2046 @@
+# ============================================================
+# Clash Verge Rev / 「Merge（合并配置）」扩展配置
+#
+# 用法：
+#   对当前订阅右键 → 「扩展配置」→ 新建 Merge（合并配置）→
+#   粘贴本文件全部内容 → 保存并启用 → 刷新当前配置。
+#   也可作为全局扩展配置（Global Merge）使用。
+#
+# 本文件会整块替换规则与代理组（数组整体替换），并合并 rule-providers
+# （名称均带 mrd-/hc-/fc- 前缀，不会覆盖其他 provider）。
+# 该文件只适用于 Clash Verge Rev（Mihomo）。
+# ============================================================
+
+rule-providers:
+  hc-bank-hk:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/HenryChiao/the_clash_ruleset/main/The_Location_rule-set/Bank_rule-set/bank-hk.list
+    path: ./rule-providers/hc-bank-hk.list
+    proxy: Auto
+    interval: 86400
+  fc-bank-hsbc:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/forecho/broker-rules/main/Source/bank/hsbc.conf
+    path: ./rule-providers/fc-bank-hsbc.list
+    proxy: Auto
+    interval: 86400
+  fc-bank-zabank:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/forecho/broker-rules/main/Source/bank/zabank.conf
+    path: ./rule-providers/fc-bank-zabank.list
+    proxy: Auto
+    interval: 86400
+  fc-bank-elebank:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/forecho/broker-rules/main/Source/bank/elebank.conf
+    path: ./rule-providers/fc-bank-elebank.list
+    proxy: Auto
+    interval: 86400
+  fc-broker-schwab:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/forecho/broker-rules/main/Source/broker/schwab.conf
+    path: ./rule-providers/fc-broker-schwab.list
+    proxy: Auto
+    interval: 86400
+  mrd-paypal:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.mrs
+    path: ./rule-providers/mrd-paypal.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-wise:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/wise.mrs
+    path: ./rule-providers/mrd-wise.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-binance:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/binance.mrs
+    path: ./rule-providers/mrd-binance.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-okx:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/okx.mrs
+    path: ./rule-providers/mrd-okx.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-bybit:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bybit.mrs
+    path: ./rule-providers/mrd-bybit.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-openai:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.mrs
+    path: ./rule-providers/mrd-openai.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-anthropic:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.mrs
+    path: ./rule-providers/mrd-anthropic.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-google-gemini:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.mrs
+    path: ./rule-providers/mrd-google-gemini.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-github-copilot:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github-copilot.mrs
+    path: ./rule-providers/mrd-github-copilot.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-huggingface:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/huggingface.mrs
+    path: ./rule-providers/mrd-huggingface.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-deepseek:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/deepseek.mrs
+    path: ./rule-providers/mrd-deepseek.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-apple-intelligence:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-intelligence.mrs
+    path: ./rule-providers/mrd-apple-intelligence.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-category-ai-notcn:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.mrs
+    path: ./rule-providers/mrd-category-ai-notcn.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-category-ai-cn:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-cn.mrs
+    path: ./rule-providers/mrd-category-ai-cn.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-category-ads-all:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs
+    path: ./rule-providers/mrd-category-ads-all.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-adobe-activation:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe-activation.mrs
+    path: ./rule-providers/mrd-adobe-activation.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-category-speedtest:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-speedtest.mrs
+    path: ./rule-providers/mrd-category-speedtest.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-biliintl:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/biliintl.mrs
+    path: ./rule-providers/mrd-biliintl.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-bilibili:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bilibili.mrs
+    path: ./rule-providers/mrd-bilibili.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-bahamut:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bahamut.mrs
+    path: ./rule-providers/mrd-bahamut.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-abema:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/abema.mrs
+    path: ./rule-providers/mrd-abema.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-niconico:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/niconico.mrs
+    path: ./rule-providers/mrd-niconico.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-youtube:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs
+    path: ./rule-providers/mrd-youtube.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-twitch:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitch.mrs
+    path: ./rule-providers/mrd-twitch.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-hulu:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hulu.mrs
+    path: ./rule-providers/mrd-hulu.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-netflix:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.mrs
+    path: ./rule-providers/mrd-netflix.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-hbo:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hbo.mrs
+    path: ./rule-providers/mrd-hbo.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-disney:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.mrs
+    path: ./rule-providers/mrd-disney.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-primevideo:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/primevideo.mrs
+    path: ./rule-providers/mrd-primevideo.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-google-play:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-play.mrs
+    path: ./rule-providers/mrd-google-play.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-googlefcm:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/googlefcm.mrs
+    path: ./rule-providers/mrd-googlefcm.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-google-trust-services:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-trust-services.mrs
+    path: ./rule-providers/mrd-google-trust-services.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-google:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs
+    path: ./rule-providers/mrd-google.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-apple-cn:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-cn.mrs
+    path: ./rule-providers/mrd-apple-cn.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-apple-music:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-music.mrs
+    path: ./rule-providers/mrd-apple-music.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-apple-podcasts:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-podcasts.mrs
+    path: ./rule-providers/mrd-apple-podcasts.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-apple-tvplus:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-tvplus.mrs
+    path: ./rule-providers/mrd-apple-tvplus.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-icloud:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/icloud.mrs
+    path: ./rule-providers/mrd-icloud.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-icloudprivaterelay:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/icloudprivaterelay.mrs
+    path: ./rule-providers/mrd-icloudprivaterelay.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-apple:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.mrs
+    path: ./rule-providers/mrd-apple.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-gitlab:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gitlab.mrs
+    path: ./rule-providers/mrd-gitlab.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-docker:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/docker.mrs
+    path: ./rule-providers/mrd-docker.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-github:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs
+    path: ./rule-providers/mrd-github.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-onedrive:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/onedrive.mrs
+    path: ./rule-providers/mrd-onedrive.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-bing:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bing.mrs
+    path: ./rule-providers/mrd-bing.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-xbox:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xbox.mrs
+    path: ./rule-providers/mrd-xbox.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-microsoft:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.mrs
+    path: ./rule-providers/mrd-microsoft.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-spotify:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.mrs
+    path: ./rule-providers/mrd-spotify.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-soundcloud:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/soundcloud.mrs
+    path: ./rule-providers/mrd-soundcloud.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-tidal:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tidal.mrs
+    path: ./rule-providers/mrd-tidal.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-discord:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/discord.mrs
+    path: ./rule-providers/mrd-discord.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-telegram:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs
+    path: ./rule-providers/mrd-telegram.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-whatsapp:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/whatsapp.mrs
+    path: ./rule-providers/mrd-whatsapp.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-line:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/line.mrs
+    path: ./rule-providers/mrd-line.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-linkedin:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/linkedin.mrs
+    path: ./rule-providers/mrd-linkedin.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-instagram:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/instagram.mrs
+    path: ./rule-providers/mrd-instagram.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-x:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.mrs
+    path: ./rule-providers/mrd-x.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-tiktok:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.mrs
+    path: ./rule-providers/mrd-tiktok.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-facebook:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/facebook.mrs
+    path: ./rule-providers/mrd-facebook.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-threads:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/threads.mrs
+    path: ./rule-providers/mrd-threads.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-reddit:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/reddit.mrs
+    path: ./rule-providers/mrd-reddit.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-signal:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/signal.mrs
+    path: ./rule-providers/mrd-signal.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-zoom:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/zoom.mrs
+    path: ./rule-providers/mrd-zoom.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-pinterest:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/pinterest.mrs
+    path: ./rule-providers/mrd-pinterest.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-category-game-platforms-download:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-game-platforms-download.mrs
+    path: ./rule-providers/mrd-category-game-platforms-download.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-epicgames:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/epicgames.mrs
+    path: ./rule-providers/mrd-epicgames.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-playstation:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/playstation.mrs
+    path: ./rule-providers/mrd-playstation.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-nintendo:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/nintendo.mrs
+    path: ./rule-providers/mrd-nintendo.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-steam:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam.mrs
+    path: ./rule-providers/mrd-steam.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-notion:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/notion.mrs
+    path: ./rule-providers/mrd-notion.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-dropbox:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/dropbox.mrs
+    path: ./rule-providers/mrd-dropbox.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-amazon:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/amazon.mrs
+    path: ./rule-providers/mrd-amazon.mrs
+    proxy: Auto
+    interval: 86400
+  hc-vowifi:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/HenryChiao/the_clash_ruleset/main/The_Location_rule-set/Wi-Fi_Calling_rule-set/vowifi-country-rules.yaml
+    path: ./rule-providers/hc-vowifi.list
+    proxy: Auto
+    interval: 86400
+  mrd-category-cdn-not-cn:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-cdn-!cn.mrs
+    path: ./rule-providers/mrd-category-cdn-not-cn.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-category-cdn-cn:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-cdn-cn.mrs
+    path: ./rule-providers/mrd-category-cdn-cn.mrs
+    proxy: Auto
+    interval: 86400
+  mrd-geoip-cn:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs
+    path: ./rule-providers/mrd-geoip-cn.mrs
+    proxy: Auto
+    interval: 86400
+proxy-groups:
+- name: Auto
+  type: url-test
+  include-all-proxies: true
+  url: http://cp.cloudflare.com/generate_204
+  interval: 900
+- name: Auto Hong Kong
+  type: url-test
+  include-all-proxies: true
+  filter: 香港|Hong Kong|🇭🇰
+  url: http://cp.cloudflare.com/generate_204
+  interval: 900
+- name: Auto Taiwan
+  type: url-test
+  include-all-proxies: true
+  filter: 台湾|台灣|Taiwan|🇹🇼
+  url: http://cp.cloudflare.com/generate_204
+  interval: 900
+- name: Auto Japan
+  type: url-test
+  include-all-proxies: true
+  filter: 日本|Japan|🇯🇵
+  url: http://cp.cloudflare.com/generate_204
+  interval: 900
+- name: Auto Singapore
+  type: url-test
+  include-all-proxies: true
+  filter: 新加坡|Singapore|🇸🇬
+  url: http://cp.cloudflare.com/generate_204
+  interval: 900
+- name: Auto United States
+  type: url-test
+  include-all-proxies: true
+  filter: 美国|美國|United States|USA|🇺🇸
+  url: http://cp.cloudflare.com/generate_204
+  interval: 900
+- name: Hong Kong
+  type: select
+  include-all-proxies: true
+  filter: 香港|Hong Kong|🇭🇰
+- name: Taiwan
+  type: select
+  include-all-proxies: true
+  filter: 台湾|台灣|Taiwan|🇹🇼
+- name: Japan
+  type: select
+  include-all-proxies: true
+  filter: 日本|Japan|🇯🇵
+- name: Singapore
+  type: select
+  include-all-proxies: true
+  filter: 新加坡|Singapore|🇸🇬
+- name: United States
+  type: select
+  include-all-proxies: true
+  filter: 美国|美國|United States|USA|🇺🇸
+- name: Final A
+  type: select
+  proxies:
+  - Auto Hong Kong
+  - Auto
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  include-all-proxies: true
+- name: Final B
+  type: select
+  proxies:
+  - Auto Hong Kong
+  - Auto
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  include-all-proxies: true
+- name: HK Banks
+  type: select
+  proxies:
+  - DIRECT
+  - Auto Hong Kong
+  - Hong Kong
+- name: Schwab
+  type: select
+  proxies:
+  - Auto Hong Kong
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Singapore
+  - United States
+  - DIRECT
+- name: paypal
+  type: select
+  proxies:
+  - Auto United States
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: Wise
+  type: select
+  proxies:
+  - DIRECT
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+- name: binance
+  type: select
+  proxies:
+  - Auto Japan
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: okx
+  type: select
+  proxies:
+  - Auto Japan
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: bybit
+  type: select
+  proxies:
+  - Auto Japan
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: openai
+  type: select
+  proxies:
+  - Auto Singapore
+  - Auto Taiwan
+  - Auto Japan
+  - Auto United States
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - DIRECT
+- name: anthropic
+  type: select
+  proxies:
+  - Auto Singapore
+  - Auto Taiwan
+  - Auto Japan
+  - Auto United States
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+- name: google-gemini
+  type: select
+  proxies:
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - DIRECT
+  - Google
+- name: github-copilot
+  type: select
+  proxies:
+  - Auto Singapore
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - DIRECT
+  - Microsoft
+- name: huggingface
+  type: select
+  proxies:
+  - Auto Singapore
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - DIRECT
+- name: deepseek
+  type: select
+  proxies:
+  - DIRECT
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+- name: apple-intelligence
+  type: select
+  proxies:
+  - Auto United States
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - DIRECT
+  - Apple
+- name: category-ai-!cn
+  type: select
+  proxies:
+  - Auto Singapore
+  - Auto Taiwan
+  - Auto Japan
+  - Auto United States
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - DIRECT
+- name: category-ai-cn
+  type: select
+  proxies:
+  - DIRECT
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+- name: category-ads-all
+  type: select
+  proxies:
+  - REJECT
+- name: Adobe
+  type: select
+  proxies:
+  - REJECT
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: category-speedtest
+  type: select
+  proxies:
+  - DIRECT
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+- name: biliintl
+  type: select
+  proxies:
+  - DIRECT
+  - Auto Taiwan
+  - Auto Singapore
+  - Taiwan
+  - Singapore
+  - Final A
+  - Final B
+- name: bilibili
+  type: select
+  proxies:
+  - DIRECT
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+- name: bahamut
+  type: select
+  proxies:
+  - Auto Taiwan
+  - Taiwan
+  - DIRECT
+- name: abema
+  type: select
+  proxies:
+  - Auto Japan
+  - Japan
+  - DIRECT
+- name: niconico
+  type: select
+  proxies:
+  - Auto Japan
+  - Japan
+  - DIRECT
+- name: youtube
+  type: select
+  proxies:
+  - Google
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: twitch
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: hulu
+  type: select
+  proxies:
+  - Auto United States
+  - Auto Japan
+  - Japan
+  - United States
+  - DIRECT
+- name: netflix
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: hbo
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: disney
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: primevideo
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: google-play
+  type: select
+  proxies:
+  - Google
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: googlefcm
+  type: select
+  proxies:
+  - Google
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: google-trust-services
+  type: select
+  proxies:
+  - Google
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: Google
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: apple-cn
+  type: select
+  proxies:
+  - Apple
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: apple-music
+  type: select
+  proxies:
+  - Apple
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: apple-podcasts
+  type: select
+  proxies:
+  - Apple
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: apple-tvplus
+  type: select
+  proxies:
+  - Apple
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: icloud
+  type: select
+  proxies:
+  - Apple
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: icloudprivaterelay
+  type: select
+  proxies:
+  - Apple
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: Apple
+  type: select
+  proxies:
+  - DIRECT
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+- name: gitlab
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: docker
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: github
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+  - Microsoft
+- name: onedrive
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+  - Microsoft
+- name: bing
+  type: select
+  proxies:
+  - Microsoft
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: xbox
+  type: select
+  proxies:
+  - Microsoft
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: Microsoft
+  type: select
+  proxies:
+  - DIRECT
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+- name: spotify
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: soundcloud
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: tidal
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: discord
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: telegram
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: whatsapp
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: line
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: linkedin
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: instagram
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: x
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: tiktok
+  type: select
+  proxies:
+  - Auto United States
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: facebook
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: threads
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: reddit
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: signal
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: zoom
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: pinterest
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: category-game-platforms-download
+  type: select
+  proxies:
+  - DIRECT
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+- name: epicgames
+  type: select
+  proxies:
+  - DIRECT
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+- name: playstation
+  type: select
+  proxies:
+  - Auto Japan
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: nintendo
+  type: select
+  proxies:
+  - Auto Japan
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: steam
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: notion
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: dropbox
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: amazon
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: WifiCalling
+  type: select
+  proxies:
+  - DIRECT
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+- name: CDN World
+  type: select
+  proxies:
+  - DIRECT
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+- name: CDN CN
+  type: select
+  proxies:
+  - DIRECT
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+- name: CN
+  type: select
+  proxies:
+  - DIRECT
+- name: Fallback
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+rules:
+- RULE-SET,hc-bank-hk,HK Banks
+- RULE-SET,fc-bank-hsbc,HK Banks
+- RULE-SET,fc-bank-zabank,HK Banks
+- RULE-SET,fc-bank-elebank,HK Banks
+- RULE-SET,fc-broker-schwab,Schwab
+- RULE-SET,mrd-paypal,paypal
+- RULE-SET,mrd-wise,Wise
+- RULE-SET,mrd-binance,binance
+- RULE-SET,mrd-okx,okx
+- RULE-SET,mrd-bybit,bybit
+- RULE-SET,mrd-openai,openai
+- RULE-SET,mrd-anthropic,anthropic
+- RULE-SET,mrd-google-gemini,google-gemini
+- RULE-SET,mrd-github-copilot,github-copilot
+- RULE-SET,mrd-huggingface,huggingface
+- RULE-SET,mrd-deepseek,deepseek
+- RULE-SET,mrd-apple-intelligence,apple-intelligence
+- RULE-SET,mrd-category-ai-notcn,category-ai-!cn
+- RULE-SET,mrd-category-ai-cn,category-ai-cn
+- RULE-SET,mrd-category-ads-all,category-ads-all
+- RULE-SET,mrd-adobe-activation,Adobe
+- RULE-SET,mrd-category-speedtest,category-speedtest
+- RULE-SET,mrd-biliintl,biliintl
+- RULE-SET,mrd-bilibili,bilibili
+- RULE-SET,mrd-bahamut,bahamut
+- RULE-SET,mrd-abema,abema
+- RULE-SET,mrd-niconico,niconico
+- RULE-SET,mrd-youtube,youtube
+- RULE-SET,mrd-twitch,twitch
+- RULE-SET,mrd-hulu,hulu
+- RULE-SET,mrd-netflix,netflix
+- RULE-SET,mrd-hbo,hbo
+- RULE-SET,mrd-disney,disney
+- RULE-SET,mrd-primevideo,primevideo
+- RULE-SET,mrd-google-play,google-play
+- RULE-SET,mrd-googlefcm,googlefcm
+- RULE-SET,mrd-google-trust-services,google-trust-services
+- RULE-SET,mrd-google,Google
+- RULE-SET,mrd-apple-cn,apple-cn
+- RULE-SET,mrd-apple-music,apple-music
+- RULE-SET,mrd-apple-podcasts,apple-podcasts
+- RULE-SET,mrd-apple-tvplus,apple-tvplus
+- RULE-SET,mrd-icloud,icloud
+- RULE-SET,mrd-icloudprivaterelay,icloudprivaterelay
+- RULE-SET,mrd-apple,Apple
+- RULE-SET,mrd-gitlab,gitlab
+- RULE-SET,mrd-docker,docker
+- RULE-SET,mrd-github,github
+- RULE-SET,mrd-onedrive,onedrive
+- RULE-SET,mrd-bing,bing
+- RULE-SET,mrd-xbox,xbox
+- RULE-SET,mrd-microsoft,Microsoft
+- RULE-SET,mrd-spotify,spotify
+- RULE-SET,mrd-soundcloud,soundcloud
+- RULE-SET,mrd-tidal,tidal
+- RULE-SET,mrd-discord,discord
+- RULE-SET,mrd-telegram,telegram
+- RULE-SET,mrd-whatsapp,whatsapp
+- RULE-SET,mrd-line,line
+- RULE-SET,mrd-linkedin,linkedin
+- RULE-SET,mrd-instagram,instagram
+- RULE-SET,mrd-x,x
+- RULE-SET,mrd-tiktok,tiktok
+- RULE-SET,mrd-facebook,facebook
+- RULE-SET,mrd-threads,threads
+- RULE-SET,mrd-reddit,reddit
+- RULE-SET,mrd-signal,signal
+- RULE-SET,mrd-zoom,zoom
+- RULE-SET,mrd-pinterest,pinterest
+- RULE-SET,mrd-category-game-platforms-download,category-game-platforms-download
+- RULE-SET,mrd-epicgames,epicgames
+- RULE-SET,mrd-playstation,playstation
+- RULE-SET,mrd-nintendo,nintendo
+- RULE-SET,mrd-steam,steam
+- RULE-SET,mrd-notion,notion
+- RULE-SET,mrd-dropbox,dropbox
+- RULE-SET,mrd-amazon,amazon
+- RULE-SET,hc-vowifi,WifiCalling
+- RULE-SET,mrd-category-cdn-not-cn,CDN World
+- RULE-SET,mrd-category-cdn-cn,CDN CN
+- RULE-SET,mrd-geoip-cn,CN
+- MATCH,Fallback
