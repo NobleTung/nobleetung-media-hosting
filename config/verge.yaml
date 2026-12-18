@@ -664,58 +664,64 @@ proxy-groups:
 - name: Auto
   type: url-test
   include-all-proxies: true
+  exclude-filter: (?i)(?<![0-9])(?:[2-9]|[1-9][0-9]+|[01]\.[0-9]+|\.[0-9]+)\s*[x×倍]
   url: http://cp.cloudflare.com/generate_204
   interval: 900
 - name: Auto Hong Kong
   type: url-test
   include-all-proxies: true
-  filter: 香港|Hong Kong|🇭🇰
+  filter: (?i)(?:(?<![A-Za-z])(?:HK|HKG|TKO)(?![A-Za-z])|Hong[\s._-]*Kong|Hong[\s._-]*Kong[\s._-]*Island|Kowloon|Kowloon[\s._-]*Bay|Tseung[\s._-]*Kwan[\s._-]*O|Kwai[\s._-]*Chung|Tsuen[\s._-]*Wan|Chai[\s._-]*Wan|Sha[\s._-]*Tin|New[\s._-]*Territories|香港|港島|港岛|九龍|九龙|九龍灣|九龙湾|將軍澳|将军澳|葵涌|荃灣|荃湾|柴灣|柴湾|沙田|新界|🇭🇰)
+  exclude-filter: (?i)(?<![0-9])(?:[2-9]|[1-9][0-9]+|[01]\.[0-9]+|\.[0-9]+)\s*[x×倍]
   url: http://cp.cloudflare.com/generate_204
   interval: 900
 - name: Auto Taiwan
   type: url-test
   include-all-proxies: true
-  filter: 台湾|台灣|Taiwan|🇹🇼
+  filter: (?i)(?:(?<![A-Za-z])(?:TW|TWN|TPE|TSA|KHH|RMQ)(?![A-Za-z])|Taiwan|Taipei|New[\s._-]*Taipei|Taoyuan|Hsinchu|Taichung|Changhua|Chiayi|Tainan|Kaohsiung|Pingtung|台湾|台灣|臺灣|臺北|台北|桃園|桃园|新竹|臺中|台中|彰化|嘉義|嘉义|臺南|台南|高雄|屏東|屏东|🇹🇼)
+  exclude-filter: (?i)(?<![0-9])(?:[2-9]|[1-9][0-9]+|[01]\.[0-9]+|\.[0-9]+)\s*[x×倍]
   url: http://cp.cloudflare.com/generate_204
   interval: 900
 - name: Auto Japan
   type: url-test
   include-all-proxies: true
-  filter: 日本|Japan|🇯🇵
+  filter: (?i)(?:(?<![A-Za-z])(?:JP|JPN|NRT|HND|KIX|ITM|TYO|OSA|NGO|FUK|CTS|OKA)(?![A-Za-z])|Japan|Tokyo|Osaka|Nagoya|Fukuoka|Yokohama|Saitama|Chiba|Kyoto|Kobe|Sapporo|Sendai|Okinawa|Naha|日本|東京|东京|大阪|名古屋|福岡|福冈|橫濱|横滨|埼玉|千葉|千叶|京都|神戶|神户|札幌|仙台|沖繩|冲绳|那霸|🇯🇵)
+  exclude-filter: (?i)(?<![0-9])(?:[2-9]|[1-9][0-9]+|[01]\.[0-9]+|\.[0-9]+)\s*[x×倍]
   url: http://cp.cloudflare.com/generate_204
   interval: 900
 - name: Auto Singapore
   type: url-test
   include-all-proxies: true
-  filter: 新加坡|Singapore|🇸🇬
+  filter: (?i)(?:(?<![A-Za-z])(?:SG|SGP|SIN|XSP)(?![A-Za-z])|Singapore|Jurong|Changi|Tuas|Loyang|Tai[\s._-]*Seng|Woodlands|Punggol|Paya[\s._-]*Lebar|Bedok|新加坡|獅城|狮城|裕廊|樟宜|大士|羅央|罗央|兀蘭|兀兰|榜鵝|榜鹅|巴耶利峇|勿洛|🇸🇬)
+  exclude-filter: (?i)(?<![0-9])(?:[2-9]|[1-9][0-9]+|[01]\.[0-9]+|\.[0-9]+)\s*[x×倍]
   url: http://cp.cloudflare.com/generate_204
   interval: 900
 - name: Auto United States
   type: url-test
   include-all-proxies: true
-  filter: 美国|美國|United States|USA|🇺🇸
+  filter: (?i)(?:(?<![A-Za-z])(?:US|USA|LAX|SFO|SJC|SEA|JFK|EWR|ORD|DFW|ATL|MIA|IAD|PHX|DEN|BOS|PDX|LAS|HNL|SAN|IAH|MSP|DTW|CLT|PHL|AUS|SLC|DCA|NYC|LA|NY|SF|SJ)(?![A-Za-z])|United[\s._-]*States|United[\s._-]*States[\s._-]*of[\s._-]*America|U\.S\.|Los[\s._-]*Angeles|San[\s._-]*Jose|San[\s._-]*Francisco|Silicon[\s._-]*Valley|Seattle|Chicago|New[\s._-]*York|Dallas|Houston|Atlanta|Miami|Washington|Ashburn|Virginia|Phoenix|Denver|Boston|Portland|Las[\s._-]*Vegas|Honolulu|Hawaii|San[\s._-]*Diego|Philadelphia|Detroit|Charlotte|Nashville|Austin|Salt[\s._-]*Lake[\s._-]*City|Kansas[\s._-]*City|Minneapolis|美国|美國|洛杉矶|洛杉磯|圣何塞|聖何塞|旧金山|舊金山|矽谷|硅谷|西雅图|西雅圖|芝加哥|纽约|紐約|达拉斯|達拉斯|休斯顿|休斯敦|亚特兰大|亞特蘭大|迈阿密|邁阿密|华盛顿|華盛頓|阿什本|弗吉尼亚|弗吉尼亞|凤凰城|鳳凰城|菲尼克斯|丹佛|波士顿|波士頓|波特兰|波特蘭|拉斯维加斯|拉斯維加斯|檀香山|夏威夷|圣迭戈|聖迭戈|费城|費城|底特律|夏洛特|纳什维尔|納什維爾|奥斯汀|奧斯汀|盐湖城|鹽湖城|堪萨斯城|堪薩斯城|明尼阿波利斯|🇺🇸)
+  exclude-filter: (?i)(?<![0-9])(?:[2-9]|[1-9][0-9]+|[01]\.[0-9]+|\.[0-9]+)\s*[x×倍]
   url: http://cp.cloudflare.com/generate_204
   interval: 900
 - name: Hong Kong
   type: select
   include-all-proxies: true
-  filter: 香港|Hong Kong|🇭🇰
+  filter: (?i)(?:(?<![A-Za-z])(?:HK|HKG|TKO)(?![A-Za-z])|Hong[\s._-]*Kong|Hong[\s._-]*Kong[\s._-]*Island|Kowloon|Kowloon[\s._-]*Bay|Tseung[\s._-]*Kwan[\s._-]*O|Kwai[\s._-]*Chung|Tsuen[\s._-]*Wan|Chai[\s._-]*Wan|Sha[\s._-]*Tin|New[\s._-]*Territories|香港|港島|港岛|九龍|九龙|九龍灣|九龙湾|將軍澳|将军澳|葵涌|荃灣|荃湾|柴灣|柴湾|沙田|新界|🇭🇰)
 - name: Taiwan
   type: select
   include-all-proxies: true
-  filter: 台湾|台灣|Taiwan|🇹🇼
+  filter: (?i)(?:(?<![A-Za-z])(?:TW|TWN|TPE|TSA|KHH|RMQ)(?![A-Za-z])|Taiwan|Taipei|New[\s._-]*Taipei|Taoyuan|Hsinchu|Taichung|Changhua|Chiayi|Tainan|Kaohsiung|Pingtung|台湾|台灣|臺灣|臺北|台北|桃園|桃园|新竹|臺中|台中|彰化|嘉義|嘉义|臺南|台南|高雄|屏東|屏东|🇹🇼)
 - name: Japan
   type: select
   include-all-proxies: true
-  filter: 日本|Japan|🇯🇵
+  filter: (?i)(?:(?<![A-Za-z])(?:JP|JPN|NRT|HND|KIX|ITM|TYO|OSA|NGO|FUK|CTS|OKA)(?![A-Za-z])|Japan|Tokyo|Osaka|Nagoya|Fukuoka|Yokohama|Saitama|Chiba|Kyoto|Kobe|Sapporo|Sendai|Okinawa|Naha|日本|東京|东京|大阪|名古屋|福岡|福冈|橫濱|横滨|埼玉|千葉|千叶|京都|神戶|神户|札幌|仙台|沖繩|冲绳|那霸|🇯🇵)
 - name: Singapore
   type: select
   include-all-proxies: true
-  filter: 新加坡|Singapore|🇸🇬
+  filter: (?i)(?:(?<![A-Za-z])(?:SG|SGP|SIN|XSP)(?![A-Za-z])|Singapore|Jurong|Changi|Tuas|Loyang|Tai[\s._-]*Seng|Woodlands|Punggol|Paya[\s._-]*Lebar|Bedok|新加坡|獅城|狮城|裕廊|樟宜|大士|羅央|罗央|兀蘭|兀兰|榜鵝|榜鹅|巴耶利峇|勿洛|🇸🇬)
 - name: United States
   type: select
   include-all-proxies: true
-  filter: 美国|美國|United States|USA|🇺🇸
+  filter: (?i)(?:(?<![A-Za-z])(?:US|USA|LAX|SFO|SJC|SEA|JFK|EWR|ORD|DFW|ATL|MIA|IAD|PHX|DEN|BOS|PDX|LAS|HNL|SAN|IAH|MSP|DTW|CLT|PHL|AUS|SLC|DCA|NYC|LA|NY|SF|SJ)(?![A-Za-z])|United[\s._-]*States|United[\s._-]*States[\s._-]*of[\s._-]*America|U\.S\.|Los[\s._-]*Angeles|San[\s._-]*Jose|San[\s._-]*Francisco|Silicon[\s._-]*Valley|Seattle|Chicago|New[\s._-]*York|Dallas|Houston|Atlanta|Miami|Washington|Ashburn|Virginia|Phoenix|Denver|Boston|Portland|Las[\s._-]*Vegas|Honolulu|Hawaii|San[\s._-]*Diego|Philadelphia|Detroit|Charlotte|Nashville|Austin|Salt[\s._-]*Lake[\s._-]*City|Kansas[\s._-]*City|Minneapolis|美国|美國|洛杉矶|洛杉磯|圣何塞|聖何塞|旧金山|舊金山|矽谷|硅谷|西雅图|西雅圖|芝加哥|纽约|紐約|达拉斯|達拉斯|休斯顿|休斯敦|亚特兰大|亞特蘭大|迈阿密|邁阿密|华盛顿|華盛頓|阿什本|弗吉尼亚|弗吉尼亞|凤凰城|鳳凰城|菲尼克斯|丹佛|波士顿|波士頓|波特兰|波特蘭|拉斯维加斯|拉斯維加斯|檀香山|夏威夷|圣迭戈|聖迭戈|费城|費城|底特律|夏洛特|纳什维尔|納什維爾|奥斯汀|奧斯汀|盐湖城|鹽湖城|堪萨斯城|堪薩斯城|明尼阿波利斯|🇺🇸)
 - name: Final A
   type: select
   proxies:
@@ -752,7 +758,7 @@ proxy-groups:
   - Singapore
   - United States
   - DIRECT
-- name: paypal
+- name: PayPal
   type: select
   proxies:
   - Auto United States
@@ -784,7 +790,7 @@ proxy-groups:
   - United States
   - Final A
   - Final B
-- name: binance
+- name: Binance
   type: select
   proxies:
   - Auto Japan
@@ -800,7 +806,7 @@ proxy-groups:
   - Final A
   - Final B
   - DIRECT
-- name: okx
+- name: OKX
   type: select
   proxies:
   - Auto Japan
@@ -816,7 +822,7 @@ proxy-groups:
   - Final A
   - Final B
   - DIRECT
-- name: bybit
+- name: Bybit
   type: select
   proxies:
   - Auto Japan
@@ -832,7 +838,7 @@ proxy-groups:
   - Final A
   - Final B
   - DIRECT
-- name: openai
+- name: OpenAI
   type: select
   proxies:
   - Auto Singapore
@@ -844,7 +850,7 @@ proxy-groups:
   - Singapore
   - United States
   - DIRECT
-- name: anthropic
+- name: Anthropic
   type: select
   proxies:
   - Auto Singapore
@@ -855,7 +861,7 @@ proxy-groups:
   - Japan
   - Singapore
   - United States
-- name: google-gemini
+- name: Google Gemini
   type: select
   proxies:
   - Auto Hong Kong
@@ -870,7 +876,7 @@ proxy-groups:
   - United States
   - DIRECT
   - Google
-- name: github-copilot
+- name: GitHub Copilot
   type: select
   proxies:
   - Auto Singapore
@@ -885,7 +891,7 @@ proxy-groups:
   - United States
   - DIRECT
   - Microsoft
-- name: huggingface
+- name: Hugging Face
   type: select
   proxies:
   - Auto Singapore
@@ -899,7 +905,7 @@ proxy-groups:
   - Singapore
   - United States
   - DIRECT
-- name: deepseek
+- name: DeepSeek
   type: select
   proxies:
   - DIRECT
@@ -913,7 +919,7 @@ proxy-groups:
   - Japan
   - Singapore
   - United States
-- name: apple-intelligence
+- name: Apple Intelligence
   type: select
   proxies:
   - Auto United States
@@ -928,7 +934,7 @@ proxy-groups:
   - United States
   - DIRECT
   - Apple
-- name: category-ai-!cn
+- name: AI World Fallback
   type: select
   proxies:
   - Auto Singapore
@@ -940,7 +946,7 @@ proxy-groups:
   - Singapore
   - United States
   - DIRECT
-- name: category-ai-cn
+- name: AI CN Fallback
   type: select
   proxies:
   - DIRECT
@@ -954,7 +960,7 @@ proxy-groups:
   - Japan
   - Singapore
   - United States
-- name: category-ads-all
+- name: Ads
   type: select
   proxies:
   - REJECT
@@ -976,7 +982,7 @@ proxy-groups:
   - Final A
   - Final B
   - DIRECT
-- name: category-speedtest
+- name: Speedtest
   type: select
   proxies:
   - DIRECT
@@ -993,7 +999,7 @@ proxy-groups:
   - United States
   - Final A
   - Final B
-- name: biliintl
+- name: Bilibili International
   type: select
   proxies:
   - DIRECT
@@ -1003,7 +1009,7 @@ proxy-groups:
   - Singapore
   - Final A
   - Final B
-- name: bilibili
+- name: Bilibili
   type: select
   proxies:
   - DIRECT
@@ -1020,25 +1026,25 @@ proxy-groups:
   - United States
   - Final A
   - Final B
-- name: bahamut
+- name: Bahamut
   type: select
   proxies:
   - Auto Taiwan
   - Taiwan
   - DIRECT
-- name: abema
+- name: ABEMA
   type: select
   proxies:
   - Auto Japan
   - Japan
   - DIRECT
-- name: niconico
+- name: Niconico
   type: select
   proxies:
   - Auto Japan
   - Japan
   - DIRECT
-- name: youtube
+- name: YouTube
   type: select
   proxies:
   - Google
@@ -1056,7 +1062,7 @@ proxy-groups:
   - Final A
   - Final B
   - DIRECT
-- name: twitch
+- name: Twitch
   type: select
   proxies:
   - Final A
@@ -1073,7 +1079,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: hulu
+- name: Hulu
   type: select
   proxies:
   - Auto United States
@@ -1081,24 +1087,7 @@ proxy-groups:
   - Japan
   - United States
   - DIRECT
-- name: netflix
-  type: select
-  proxies:
-  - Final A
-  - Auto
-  - Auto Hong Kong
-  - Auto Taiwan
-  - Auto Japan
-  - Auto Singapore
-  - Auto United States
-  - Hong Kong
-  - Taiwan
-  - Japan
-  - Singapore
-  - United States
-  - Final B
-  - DIRECT
-- name: hbo
+- name: Netflix
   type: select
   proxies:
   - Final A
@@ -1115,7 +1104,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: disney
+- name: HBO
   type: select
   proxies:
   - Final A
@@ -1132,7 +1121,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: primevideo
+- name: Disney+
   type: select
   proxies:
   - Final A
@@ -1149,7 +1138,24 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: google-play
+- name: Prime Video
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: Google Play
   type: select
   proxies:
   - Google
@@ -1167,7 +1173,7 @@ proxy-groups:
   - Final A
   - Final B
   - DIRECT
-- name: googlefcm
+- name: Google FCM
   type: select
   proxies:
   - Google
@@ -1185,7 +1191,7 @@ proxy-groups:
   - Final A
   - Final B
   - DIRECT
-- name: google-trust-services
+- name: Google Trust Services
   type: select
   proxies:
   - Google
@@ -1220,7 +1226,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: apple-cn
+- name: Apple CN
   type: select
   proxies:
   - Apple
@@ -1238,7 +1244,7 @@ proxy-groups:
   - Final A
   - Final B
   - DIRECT
-- name: apple-music
+- name: Apple Music
   type: select
   proxies:
   - Apple
@@ -1256,7 +1262,7 @@ proxy-groups:
   - Final A
   - Final B
   - DIRECT
-- name: apple-podcasts
+- name: Apple Podcasts
   type: select
   proxies:
   - Apple
@@ -1274,7 +1280,7 @@ proxy-groups:
   - Final A
   - Final B
   - DIRECT
-- name: apple-tvplus
+- name: Apple TV+
   type: select
   proxies:
   - Apple
@@ -1292,7 +1298,7 @@ proxy-groups:
   - Final A
   - Final B
   - DIRECT
-- name: icloud
+- name: iCloud
   type: select
   proxies:
   - Apple
@@ -1310,7 +1316,7 @@ proxy-groups:
   - Final A
   - Final B
   - DIRECT
-- name: icloudprivaterelay
+- name: iCloud Private Relay
   type: select
   proxies:
   - Apple
@@ -1345,7 +1351,7 @@ proxy-groups:
   - United States
   - Final A
   - Final B
-- name: gitlab
+- name: GitLab
   type: select
   proxies:
   - Final A
@@ -1362,7 +1368,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: docker
+- name: Docker
   type: select
   proxies:
   - Final A
@@ -1379,25 +1385,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: github
-  type: select
-  proxies:
-  - Final A
-  - Auto
-  - Auto Hong Kong
-  - Auto Taiwan
-  - Auto Japan
-  - Auto Singapore
-  - Auto United States
-  - Hong Kong
-  - Taiwan
-  - Japan
-  - Singapore
-  - United States
-  - Final B
-  - DIRECT
-  - Microsoft
-- name: onedrive
+- name: GitHub
   type: select
   proxies:
   - Final A
@@ -1415,7 +1403,25 @@ proxy-groups:
   - Final B
   - DIRECT
   - Microsoft
-- name: bing
+- name: OneDrive
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+  - Microsoft
+- name: Bing
   type: select
   proxies:
   - Microsoft
@@ -1433,7 +1439,7 @@ proxy-groups:
   - Final A
   - Final B
   - DIRECT
-- name: xbox
+- name: Xbox
   type: select
   proxies:
   - Microsoft
@@ -1468,7 +1474,7 @@ proxy-groups:
   - United States
   - Final A
   - Final B
-- name: spotify
+- name: Spotify
   type: select
   proxies:
   - Final A
@@ -1485,7 +1491,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: soundcloud
+- name: SoundCloud
   type: select
   proxies:
   - Final A
@@ -1502,7 +1508,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: tidal
+- name: TIDAL
   type: select
   proxies:
   - Final A
@@ -1519,7 +1525,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: discord
+- name: Discord
   type: select
   proxies:
   - Final A
@@ -1536,7 +1542,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: telegram
+- name: Telegram
   type: select
   proxies:
   - Final A
@@ -1553,7 +1559,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: whatsapp
+- name: WhatsApp
   type: select
   proxies:
   - Final A
@@ -1570,7 +1576,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: line
+- name: LINE
   type: select
   proxies:
   - Final A
@@ -1587,7 +1593,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: linkedin
+- name: LinkedIn
   type: select
   proxies:
   - Final A
@@ -1604,7 +1610,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: instagram
+- name: Instagram
   type: select
   proxies:
   - Final A
@@ -1621,7 +1627,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: x
+- name: X
   type: select
   proxies:
   - Final A
@@ -1638,7 +1644,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: tiktok
+- name: TikTok
   type: select
   proxies:
   - Auto United States
@@ -1652,24 +1658,7 @@ proxy-groups:
   - Final A
   - Final B
   - DIRECT
-- name: facebook
-  type: select
-  proxies:
-  - Final A
-  - Auto
-  - Auto Hong Kong
-  - Auto Taiwan
-  - Auto Japan
-  - Auto Singapore
-  - Auto United States
-  - Hong Kong
-  - Taiwan
-  - Japan
-  - Singapore
-  - United States
-  - Final B
-  - DIRECT
-- name: threads
+- name: Facebook
   type: select
   proxies:
   - Final A
@@ -1686,7 +1675,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: reddit
+- name: Threads
   type: select
   proxies:
   - Final A
@@ -1703,7 +1692,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: signal
+- name: Reddit
   type: select
   proxies:
   - Final A
@@ -1720,7 +1709,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: zoom
+- name: Signal
   type: select
   proxies:
   - Final A
@@ -1737,7 +1726,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: pinterest
+- name: Zoom
   type: select
   proxies:
   - Final A
@@ -1754,75 +1743,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: category-game-platforms-download
-  type: select
-  proxies:
-  - DIRECT
-  - Auto
-  - Auto Hong Kong
-  - Auto Taiwan
-  - Auto Japan
-  - Auto Singapore
-  - Auto United States
-  - Hong Kong
-  - Taiwan
-  - Japan
-  - Singapore
-  - United States
-  - Final A
-  - Final B
-- name: epicgames
-  type: select
-  proxies:
-  - DIRECT
-  - Auto
-  - Auto Hong Kong
-  - Auto Taiwan
-  - Auto Japan
-  - Auto Singapore
-  - Auto United States
-  - Hong Kong
-  - Taiwan
-  - Japan
-  - Singapore
-  - United States
-  - Final A
-  - Final B
-- name: playstation
-  type: select
-  proxies:
-  - Auto Japan
-  - Auto
-  - Auto Hong Kong
-  - Auto Taiwan
-  - Auto Singapore
-  - Auto United States
-  - Hong Kong
-  - Taiwan
-  - Japan
-  - Singapore
-  - United States
-  - Final A
-  - Final B
-  - DIRECT
-- name: nintendo
-  type: select
-  proxies:
-  - Auto Japan
-  - Auto
-  - Auto Hong Kong
-  - Auto Taiwan
-  - Auto Singapore
-  - Auto United States
-  - Hong Kong
-  - Taiwan
-  - Japan
-  - Singapore
-  - United States
-  - Final A
-  - Final B
-  - DIRECT
-- name: steam
+- name: Pinterest
   type: select
   proxies:
   - Final A
@@ -1839,7 +1760,75 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: notion
+- name: Game Platforms Download
+  type: select
+  proxies:
+  - DIRECT
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+- name: Epic Games
+  type: select
+  proxies:
+  - DIRECT
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+- name: PlayStation
+  type: select
+  proxies:
+  - Auto Japan
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: Nintendo
+  type: select
+  proxies:
+  - Auto Japan
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final A
+  - Final B
+  - DIRECT
+- name: Steam
   type: select
   proxies:
   - Final A
@@ -1856,7 +1845,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: dropbox
+- name: Notion
   type: select
   proxies:
   - Final A
@@ -1873,7 +1862,7 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: amazon
+- name: Dropbox
   type: select
   proxies:
   - Final A
@@ -1890,7 +1879,24 @@ proxy-groups:
   - United States
   - Final B
   - DIRECT
-- name: WifiCalling
+- name: Amazon
+  type: select
+  proxies:
+  - Final A
+  - Auto
+  - Auto Hong Kong
+  - Auto Taiwan
+  - Auto Japan
+  - Auto Singapore
+  - Auto United States
+  - Hong Kong
+  - Taiwan
+  - Japan
+  - Singapore
+  - United States
+  - Final B
+  - DIRECT
+- name: Wi-Fi Calling
   type: select
   proxies:
   - DIRECT
@@ -1967,79 +1973,79 @@ rules:
 - RULE-SET,fc-bank-zabank,HK Banks
 - RULE-SET,fc-bank-elebank,HK Banks
 - RULE-SET,fc-broker-schwab,Schwab
-- RULE-SET,mrd-paypal,paypal
+- RULE-SET,mrd-paypal,PayPal
 - RULE-SET,mrd-wise,Wise
-- RULE-SET,mrd-binance,binance
-- RULE-SET,mrd-okx,okx
-- RULE-SET,mrd-bybit,bybit
-- RULE-SET,mrd-openai,openai
-- RULE-SET,mrd-anthropic,anthropic
-- RULE-SET,mrd-google-gemini,google-gemini
-- RULE-SET,mrd-github-copilot,github-copilot
-- RULE-SET,mrd-huggingface,huggingface
-- RULE-SET,mrd-deepseek,deepseek
-- RULE-SET,mrd-apple-intelligence,apple-intelligence
-- RULE-SET,mrd-category-ai-notcn,category-ai-!cn
-- RULE-SET,mrd-category-ai-cn,category-ai-cn
-- RULE-SET,mrd-category-ads-all,category-ads-all
+- RULE-SET,mrd-binance,Binance
+- RULE-SET,mrd-okx,OKX
+- RULE-SET,mrd-bybit,Bybit
+- RULE-SET,mrd-openai,OpenAI
+- RULE-SET,mrd-anthropic,Anthropic
+- RULE-SET,mrd-google-gemini,Google Gemini
+- RULE-SET,mrd-github-copilot,GitHub Copilot
+- RULE-SET,mrd-huggingface,Hugging Face
+- RULE-SET,mrd-deepseek,DeepSeek
+- RULE-SET,mrd-apple-intelligence,Apple Intelligence
+- RULE-SET,mrd-category-ai-notcn,AI World Fallback
+- RULE-SET,mrd-category-ai-cn,AI CN Fallback
+- RULE-SET,mrd-category-ads-all,Ads
 - RULE-SET,mrd-adobe-activation,Adobe
-- RULE-SET,mrd-category-speedtest,category-speedtest
-- RULE-SET,mrd-biliintl,biliintl
-- RULE-SET,mrd-bilibili,bilibili
-- RULE-SET,mrd-bahamut,bahamut
-- RULE-SET,mrd-abema,abema
-- RULE-SET,mrd-niconico,niconico
-- RULE-SET,mrd-youtube,youtube
-- RULE-SET,mrd-twitch,twitch
-- RULE-SET,mrd-hulu,hulu
-- RULE-SET,mrd-netflix,netflix
-- RULE-SET,mrd-hbo,hbo
-- RULE-SET,mrd-disney,disney
-- RULE-SET,mrd-primevideo,primevideo
-- RULE-SET,mrd-google-play,google-play
-- RULE-SET,mrd-googlefcm,googlefcm
-- RULE-SET,mrd-google-trust-services,google-trust-services
+- RULE-SET,mrd-category-speedtest,Speedtest
+- RULE-SET,mrd-biliintl,Bilibili International
+- RULE-SET,mrd-bilibili,Bilibili
+- RULE-SET,mrd-bahamut,Bahamut
+- RULE-SET,mrd-abema,ABEMA
+- RULE-SET,mrd-niconico,Niconico
+- RULE-SET,mrd-youtube,YouTube
+- RULE-SET,mrd-twitch,Twitch
+- RULE-SET,mrd-hulu,Hulu
+- RULE-SET,mrd-netflix,Netflix
+- RULE-SET,mrd-hbo,HBO
+- RULE-SET,mrd-disney,Disney+
+- RULE-SET,mrd-primevideo,Prime Video
+- RULE-SET,mrd-google-play,Google Play
+- RULE-SET,mrd-googlefcm,Google FCM
+- RULE-SET,mrd-google-trust-services,Google Trust Services
 - RULE-SET,mrd-google,Google
-- RULE-SET,mrd-apple-cn,apple-cn
-- RULE-SET,mrd-apple-music,apple-music
-- RULE-SET,mrd-apple-podcasts,apple-podcasts
-- RULE-SET,mrd-apple-tvplus,apple-tvplus
-- RULE-SET,mrd-icloud,icloud
-- RULE-SET,mrd-icloudprivaterelay,icloudprivaterelay
+- RULE-SET,mrd-apple-cn,Apple CN
+- RULE-SET,mrd-apple-music,Apple Music
+- RULE-SET,mrd-apple-podcasts,Apple Podcasts
+- RULE-SET,mrd-apple-tvplus,Apple TV+
+- RULE-SET,mrd-icloud,iCloud
+- RULE-SET,mrd-icloudprivaterelay,iCloud Private Relay
 - RULE-SET,mrd-apple,Apple
-- RULE-SET,mrd-gitlab,gitlab
-- RULE-SET,mrd-docker,docker
-- RULE-SET,mrd-github,github
-- RULE-SET,mrd-onedrive,onedrive
-- RULE-SET,mrd-bing,bing
-- RULE-SET,mrd-xbox,xbox
+- RULE-SET,mrd-gitlab,GitLab
+- RULE-SET,mrd-docker,Docker
+- RULE-SET,mrd-github,GitHub
+- RULE-SET,mrd-onedrive,OneDrive
+- RULE-SET,mrd-bing,Bing
+- RULE-SET,mrd-xbox,Xbox
 - RULE-SET,mrd-microsoft,Microsoft
-- RULE-SET,mrd-spotify,spotify
-- RULE-SET,mrd-soundcloud,soundcloud
-- RULE-SET,mrd-tidal,tidal
-- RULE-SET,mrd-discord,discord
-- RULE-SET,mrd-telegram,telegram
-- RULE-SET,mrd-whatsapp,whatsapp
-- RULE-SET,mrd-line,line
-- RULE-SET,mrd-linkedin,linkedin
-- RULE-SET,mrd-instagram,instagram
-- RULE-SET,mrd-x,x
-- RULE-SET,mrd-tiktok,tiktok
-- RULE-SET,mrd-facebook,facebook
-- RULE-SET,mrd-threads,threads
-- RULE-SET,mrd-reddit,reddit
-- RULE-SET,mrd-signal,signal
-- RULE-SET,mrd-zoom,zoom
-- RULE-SET,mrd-pinterest,pinterest
-- RULE-SET,mrd-category-game-platforms-download,category-game-platforms-download
-- RULE-SET,mrd-epicgames,epicgames
-- RULE-SET,mrd-playstation,playstation
-- RULE-SET,mrd-nintendo,nintendo
-- RULE-SET,mrd-steam,steam
-- RULE-SET,mrd-notion,notion
-- RULE-SET,mrd-dropbox,dropbox
-- RULE-SET,mrd-amazon,amazon
-- RULE-SET,hc-vowifi,WifiCalling
+- RULE-SET,mrd-spotify,Spotify
+- RULE-SET,mrd-soundcloud,SoundCloud
+- RULE-SET,mrd-tidal,TIDAL
+- RULE-SET,mrd-discord,Discord
+- RULE-SET,mrd-telegram,Telegram
+- RULE-SET,mrd-whatsapp,WhatsApp
+- RULE-SET,mrd-line,LINE
+- RULE-SET,mrd-linkedin,LinkedIn
+- RULE-SET,mrd-instagram,Instagram
+- RULE-SET,mrd-x,X
+- RULE-SET,mrd-tiktok,TikTok
+- RULE-SET,mrd-facebook,Facebook
+- RULE-SET,mrd-threads,Threads
+- RULE-SET,mrd-reddit,Reddit
+- RULE-SET,mrd-signal,Signal
+- RULE-SET,mrd-zoom,Zoom
+- RULE-SET,mrd-pinterest,Pinterest
+- RULE-SET,mrd-category-game-platforms-download,Game Platforms Download
+- RULE-SET,mrd-epicgames,Epic Games
+- RULE-SET,mrd-playstation,PlayStation
+- RULE-SET,mrd-nintendo,Nintendo
+- RULE-SET,mrd-steam,Steam
+- RULE-SET,mrd-notion,Notion
+- RULE-SET,mrd-dropbox,Dropbox
+- RULE-SET,mrd-amazon,Amazon
+- RULE-SET,hc-vowifi,Wi-Fi Calling
 - RULE-SET,mrd-category-cdn-not-cn,CDN World
 - RULE-SET,mrd-category-cdn-cn,CDN CN
 - RULE-SET,mrd-geoip-cn,CN
