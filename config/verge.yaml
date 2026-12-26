@@ -7,7 +7,7 @@
 #   也可作为全局扩展配置（Global Merge）使用。
 #
 # 本文件会整块替换规则与代理组（数组整体替换），并合并 rule-providers
-# （名称均带 mrd-/hc-/fc- 前缀，不会覆盖其他 provider）。
+# （名称均带 mrd-/hc-/fc-/telemetry 前缀，不会覆盖其他 provider）。
 # 该文件只适用于 Clash Verge Rev（Mihomo）。
 # ============================================================
 
@@ -162,6 +162,22 @@ rule-providers:
     format: mrs
     url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-cn.mrs
     path: ./rule-providers/mrd-category-ai-cn.mrs
+    proxy: Auto
+    interval: 86400
+  telemetry:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/NobleTung/nobleetung-media-hosting/refs/heads/main/config/rules/telemetry.list
+    path: ./rule-providers/telemetry.list
+    proxy: Auto
+    interval: 86400
+  telemetry-enhanced:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/NobleTung/nobleetung-media-hosting/refs/heads/main/config/rules/telemetry-enhanced.list
+    path: ./rule-providers/telemetry-enhanced.list
     proxy: Auto
     interval: 86400
   mrd-category-ads-all:
@@ -960,6 +976,16 @@ proxy-groups:
   - Japan
   - Singapore
   - United States
+- name: Telemetry
+  type: select
+  proxies:
+  - REJECT
+  - DIRECT
+- name: Telemetry Enhanced
+  type: select
+  proxies:
+  - DIRECT
+  - REJECT
 - name: Ads
   type: select
   proxies:
@@ -1987,6 +2013,8 @@ rules:
 - RULE-SET,mrd-apple-intelligence,Apple Intelligence
 - RULE-SET,mrd-category-ai-notcn,AI World Fallback
 - RULE-SET,mrd-category-ai-cn,AI CN Fallback
+- RULE-SET,telemetry,Telemetry
+- RULE-SET,telemetry-enhanced,Telemetry Enhanced
 - RULE-SET,mrd-category-ads-all,Ads
 - RULE-SET,mrd-adobe-activation,Adobe
 - RULE-SET,mrd-category-speedtest,Speedtest
